@@ -8,7 +8,7 @@ import {ERC1967Proxy} from "@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.s
 
 contract DeployBox is Script {
     function run() external returns (address) {
-        deployProxy();
+        return deployProxy();
     }
 
     function deployProxy() internal returns (address) {
